@@ -28,3 +28,5 @@ Demeter Financial engineers a suite of sophisticated DeFi instruments designed f
 <p align="center">
   <i>Incentivizing Harmony, Optimizing Yield.</i>
 </p>
+
+<a href="https://discord.gg/XJqs6RybTk"> JOIN US ON DISCORD </a>
